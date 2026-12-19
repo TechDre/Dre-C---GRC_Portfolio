@@ -11,7 +11,7 @@ A risk register is a living document — it evolves as the threat landscape, bus
 This project demonstrates the ability to:
 
 - Perform **risk identification and categorization** across technical, human, and operational domains
-- Conduct **likelihood and impact scoring** using NIST SP 800-30 scales
+- Conduct **likelihood and impact scoring** informed by NIST SP 800-30 Rev. 1
 - Prioritize risks using a **risk matrix**
 - Document **mitigation strategies and responsible parties**
 - Develop a **POA&M-aligned workflow** for tracking remediation
@@ -25,18 +25,18 @@ This repository is part of a larger **GRC + AI Compliance Portfolio**, showcasin
 
 | File | Description |
 |------|-------------|
-| **Risk_Register Template.xlsx** | The complete risk register. Includes likelihood, impact, scoring, and mitigation tracking. |
-| **company_risk_register_ex** | A worked example risk register with 15+ documented risks across multiple categories. |
+| [Risk_Register Template.xlsx](Risk_Register%20Template.xlsx) | The complete risk register. Includes likelihood, impact, scoring, due dates, status, and verification tracking. |
+| [company_risk_register_ex](company_risk_register_ex) | A fictional SaaS risk register with 17 risks and a worked remediation decision for R-004. |
 
 ---
 
 ## 🧭 How to Use This Risk Register
 
 1. **Identify a Risk** — Determine what could negatively impact business operations, data confidentiality, integrity, or availability.
-2. **Assign Likelihood & Impact** — Use NIST SP 800-30 scales (1–5) to ensure consistent analysis.
+2. **Assign Likelihood & Impact** — Use the example’s 1–5 scales consistently. The scales, multiplication rule, and cutoffs are local choices, not NIST requirements.
 3. **Calculate Risk Score** — Multiply Likelihood × Impact to determine priority level.
 4. **Document Mitigation Strategy** — Include administrative, technical, and operational controls where appropriate.
-5. **Track Progress** — Use POA&M fields for remediation tracking, deadlines, and responsible parties.
+5. **Track Progress** — Record the owner, due date, status, and closure evidence. Reassess residual risk after verifying remediation.
 6. **Report to Leadership** — Provide clear summaries for non-technical stakeholders.
 
 ---

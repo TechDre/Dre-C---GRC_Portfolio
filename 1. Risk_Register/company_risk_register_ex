@@ -33,13 +33,24 @@
 
 ---
 
+## Worked remediation decision: R-004
+
+This is a simulated decision, not evidence of a completed remediation.
+
+- **Why 3 × 4 = 12 (High):** In this scenario, patching is ad hoc, so missing a deadline is plausible (likelihood 3). A missed critical patch on production systems could expose customer data or disrupt the service (impact 4).
+- **Owner and due date:** The IT Operations lead owns the fix. The fictional internal target for an applicable critical patch is within 72 hours of validation; record an actual due date and time in the tracker. Status: Open.
+- **Closure evidence:** Reconcile affected assets against deployment records and confirm with a follow-up scan that the finding is no longer present. Record exceptions separately with an owner, expiration date, and approval.
+- **Residual risk:** After patching and verification, the illustrative target is 2 × 4 = 8 (Medium): the likelihood drops, but the potential impact is unchanged. Do not record the target rating as verified until the evidence supports it.
+
+---
+
 ## Risk Summary
 
 | Risk Level | Count |
 |------------|-------|
 | Critical (15–25) | 1 |
-| High (9–14) | 9 |
-| Medium (4–8) | 5 |
+| High (9–14) | 10 |
+| Medium (4–8) | 6 |
 | Low (1–3) | 0 |
 | **Total** | **17** |
 
@@ -47,7 +58,7 @@
 
 ## Notes
 
-- Risk scores are calculated as Likelihood × Impact using a 1–5 ordinal scale per NIST SP 800-30.
+- The assessment is informed by NIST SP 800-30 Rev. 1. The 1–5 scales, multiplication rule, and rating thresholds are choices for this fictional example, not NIST requirements.
 - All risks are subject to re-evaluation following significant changes to the business, technology environment, or threat landscape.
 - Risks marked "Open" have accepted mitigation strategies but controls are not yet fully implemented.
 - This register should be reviewed quarterly and updated following any material security event.
